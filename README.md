@@ -17,7 +17,7 @@ Academic research project and presentation developed for the **Sustainable Data 
   </a>
 </p>
 
-🔗 **Direct Canva Link**: [**canva.link/azvlkl0v8wunxaf**](https://canva.link/azvlkl0v8wunxaf)
+**Direct Canva Link**: [**canva.link/azvlkl0v8wunxaf**](https://canva.link/azvlkl0v8wunxaf)
 
 ---
 
