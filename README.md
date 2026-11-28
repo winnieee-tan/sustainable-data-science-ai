@@ -1,4 +1,4 @@
-# 🌱 Sustainable Data Science & AI Project
+# Sustainable Data Science & AI Project
 
 ![TU Dublin](https://img.shields.io/badge/TU%20Dublin-Year%201%20Module-003366?style=for-the-badge)
 ![Module](https://img.shields.io/badge/Module-Sustainable%20Data%20Science%20%26%20AI-2E7D32?style=for-the-badge)
@@ -9,7 +9,7 @@ Academic research project and presentation developed for the **Sustainable Data 
 
 ---
 
-## 📽️ Presentation & Slide Deck
+## Presentation & Slide Deck
 
 <p align="left">
   <a href="https://canva.link/azvlkl0v8wunxaf" target="_blank">
@@ -21,7 +21,7 @@ Academic research project and presentation developed for the **Sustainable Data 
 
 ---
 
-## 📖 Project Overview
+## Project Overview
 
 As machine learning models and artificial intelligence architectures scale rapidly, the environmental and energy footprint of computation has become a critical challenge for modern technologists. This project explores the intersection of **data science, computational sustainability, and AI ethics**:
 
@@ -32,7 +32,7 @@ As machine learning models and artificial intelligence architectures scale rapid
 
 ---
 
-## 🛠️ Core Competencies & Domains
+## Core Competencies & Domains
 
 * **Sustainable Computing**: Carbon accounting in computational workloads, hardware energy efficiency, and renewable energy integration in data centers.
 * **Algorithmic Efficiency**: Model lightweighting, pruning, optimization techniques, and trade-offs between accuracy and energy consumption.
@@ -41,7 +41,7 @@ As machine learning models and artificial intelligence architectures scale rapid
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Winnie Tan**  
 BSc in Data Science and Artificial Intelligence — Technological University Dublin (TU Dublin)  
