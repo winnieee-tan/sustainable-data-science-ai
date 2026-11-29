@@ -1,21 +1,10 @@
 # Sustainable Data Science & AI Project
 
-![TU Dublin](https://img.shields.io/badge/TU%20Dublin-Year%201%20Module-003366?style=for-the-badge)
-![Module](https://img.shields.io/badge/Module-Sustainable%20Data%20Science%20%26%20AI-2E7D32?style=for-the-badge)
-![Canva](https://img.shields.io/badge/Presentation-Canva%20Deck-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-Green%20AI%20%26%20Ethics-10B981?style=for-the-badge)
-
 Academic research project and presentation developed for the **Sustainable Data Science and AI** module in Year 1 of the **BSc in Data Science and Artificial Intelligence** at **Technological University Dublin**.
 
 ---
 
 ## Presentation & Slide Deck
-
-<p align="left">
-  <a href="https://canva.link/azvlkl0v8wunxaf" target="_blank">
-    <img src="https://img.shields.io/badge/View_Full_Presentation-Click_Here_(Canva)-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="View Presentation on Canva" />
-  </a>
-</p>
 
 **Direct Canva Link**: [**canva.link/azvlkl0v8wunxaf**](https://canva.link/azvlkl0v8wunxaf)
 
